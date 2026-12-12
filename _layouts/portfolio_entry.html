@@ -5,10 +5,21 @@ layout: default
 {{ page.date | date_to_string }}
 
 <div class="pagecontent">
-    <span>{% if page.thumbnail %}<img class="thumbnail" src="{{ page.thumbnail }}">{% endif %}</span>
-    <span>{{ content }}</span>
+  <span>{% if page.thumbnail %}<img class="thumbnail" src="{{ page.thumbnail }}">{% endif %}</span>
+  <span>{{ content }}</span>
 
-    {% if page.pdf_file %}<object class="pdf_viewer" data="{{ page.pdf_file }}" type="application/pdf"></object>{% endif %}
+  {% if page.pdf_file %}<object class="pdf_viewer" data="{{ page.pdf_file }}" type="application/pdf"></object>{% endif
+  %}
 
-    {% if page.external_link %}<a class="external_link" href="{{ page.external_link }}">{% if page.link_text %}{{ page.link_text }}{% else %}External Link{% endif %}</a>{% endif %}
+  {% if page.duckdns_domain %}<a class="external_link" href="https://{{ page.duckdns_domain }}.duckdns.org">Live
+    demo</a>{% endif %}
+
+  {% if page.external_link %}<a class="external_link" href="{{ page.external_link }}">{% if page.link_text %}{{
+    page.link_text }}{% else %}External Link{% endif %}</a>{% endif %}
+
+  {% if page.database_note %}<span class="note"><b>Note:</b> This is a live instance, and changes to the sample data are
+    persistent. Please don't vandalize my database :)</span>{% endif %}
+
+  {% if page.github_repo %}<a class="external_link" href="https://github.com/elotil/{{ page.github_repo }}">Source code
+    on GitHub</a>{% endif %}
 </div>
