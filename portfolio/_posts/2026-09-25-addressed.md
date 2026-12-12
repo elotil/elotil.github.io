@@ -3,6 +3,7 @@ title: Addressed
 permalink: portfolio/addressed
 github_repo: addressed
 duckdns_domain: addressed
+demo_pw: addy
 database_note: true
 ---
 

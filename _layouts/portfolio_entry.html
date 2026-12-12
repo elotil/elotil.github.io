@@ -16,9 +16,11 @@ layout: default
 
   {% if page.external_link %}<a class="external_link" href="{{ page.external_link }}">{% if page.link_text %}{{
     page.link_text }}{% else %}External Link{% endif %}</a>{% endif %}
+    
+  {%- if page.demo_pw %} (<b>user:</b> <code>demo</code> | <b>pass:</b> <code>{{ page.demo_pw }}</code>){% endif %}
 
-  {% if page.database_note %}<span class="note"><b>Note:</b> This is a live instance, and changes to the sample data are
-    persistent. Please don't vandalize my database :)</span>{% endif %}
+  {% if page.database_note %}<p class="note"><b>Note:</b> This is a live instance, and changes to the sample data are
+    persistent. Please don't vandalize my database :)</p>{% endif %}
 
   {% if page.github_repo %}<a class="external_link" href="https://github.com/elotil/{{ page.github_repo }}">Source code
     on GitHub</a>{% endif %}
